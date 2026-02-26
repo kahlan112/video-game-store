@@ -1,0 +1,12 @@
+{
+  "name": "video-game-store",
+  "version": "1.0.0",
+  "scripts": {
+    "build:frontend": "cd frontend && npm run build",
+    "build:backend": "cd backend/API && dotnet build",
+    "build": "npm run build:frontend && npm run build:backend",
+    "start:frontend": "cd frontend && npm run dev",
+    "start:backend": "cd backend/API && dotnet run",
+    "start": "npm run start:backend & npm run start:frontend"
+  }
+}

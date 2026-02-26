@@ -1,0 +1,5 @@
+{
+  "name": "Video Game Store",
+  "description": "A full-featured Angular video game store frontend with simulated backend services, authentication, and shopping cart functionality.",
+  "requestFramePermissions": []
+}
